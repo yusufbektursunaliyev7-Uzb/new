@@ -1,0 +1,40 @@
+@import "tailwindcss";
+li{
+    cursor: pointer;
+}
+header{
+    background-image: url(https://i.pinimg.com/originals/ec/b9/2d/ecb92d18c7855c986a5571c1b6f7cad2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.zor{
+    font-size: 50px;
+    text-align: center;
+    position: relative;
+    bottom: 800px;
+    color: black;
+}
+.input{
+    text-align: center;
+   position: relative;
+   left: 400PX;
+   font-size: 20PX;
+   bottom: 700px;
+   color: rgb(0, 0, 0);
+}
+.contact{
+    position: relative;
+    
+}
+.hayda{
+    text-align: center;
+}
+button{
+    cursor: pointer;
+}
+.main{
+    font-size: 20px;
+}
+input{
+    position: relative;
+}
